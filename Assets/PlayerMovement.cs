@@ -7,7 +7,6 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D rb;
     private Vector2 movement;
 
-    // Animator & SpriteRenderer are on the CHILD (MainPlayer)
     private Animator animator;
     private SpriteRenderer sr;
 
@@ -15,9 +14,12 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
 
-        // Find components in children
-        animator = GetComponentInChildren<Animator>();
-        sr = GetComponentInChildren<SpriteRenderer>();
+        animator = GetComponentInChildren<Animator>(true);
+        sr = GetComponentInChildren<SpriteRenderer>(true);
+
+        if (rb == null) Debug.LogError("PlayerRoot needs Rigidbody2D!");
+        if (animator == null) Debug.LogError("MainPlayer needs Animator!");
+        if (sr == null) Debug.LogError("MainPlayer needs SpriteRenderer!");
     }
 
     void Update()
@@ -25,21 +27,13 @@ public class PlayerMovement : MonoBehaviour
         float inputX = Input.GetAxisRaw("Horizontal");
         float inputY = Input.GetAxisRaw("Vertical");
 
-        // Prevent diagonal flicker (priority system)
         if (Mathf.Abs(inputX) > Mathf.Abs(inputY))
-        {
-            movement.x = inputX;
-            movement.y = 0;
-        }
+            movement = new Vector2(inputX, 0);
         else
-        {
-            movement.x = 0;
-            movement.y = inputY;
-        }
+            movement = new Vector2(0, inputY);
 
         movement = movement.normalized;
 
-        // Update Animator (on child)
         if (animator != null)
         {
             animator.SetFloat("MoveX", movement.x);
@@ -47,15 +41,17 @@ public class PlayerMovement : MonoBehaviour
             animator.SetFloat("Speed", movement.sqrMagnitude);
         }
 
-        // Flip sprite (on child)
-        if (sr != null && movement.x != 0)
+        // flip only when moving left/right
+        if (sr != null)
         {
-            sr.flipX = movement.x < 0;
+            if (movement.x > 0) sr.flipX = false;
+            else if (movement.x < 0) sr.flipX = true;
         }
     }
 
     void FixedUpdate()
     {
-        rb.linearVelocity = movement * moveSpeed;
+        if (rb != null)
+            rb.linearVelocity = movement * moveSpeed;
     }
 }
