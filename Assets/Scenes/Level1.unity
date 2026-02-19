@@ -1066,7 +1066,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 10
-  m_Sprite: {fileID: -7234040697616300703, guid: 4db1e01f2c3fdf8ccb31b389e4f8dcce, type: 3}
+  m_Sprite: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1074,7 +1074,7 @@ SpriteRenderer:
   m_Size: {x: 10.24, y: 19.204689}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!4 &762124124
@@ -1086,7 +1086,7 @@ Transform:
   m_GameObject: {fileID: 762124119}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.57, y: -10.63, z: 0}
+  m_LocalPosition: {x: -4.73, y: -3.8, z: 0}
   m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -1102,7 +1102,7 @@ Animator:
   m_GameObject: {fileID: 762124119}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: a026d298954a301a891ee3becf98761b, type: 2}
+  m_Controller: {fileID: 9100000, guid: 30deb49065788742bbc504728519720f, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
