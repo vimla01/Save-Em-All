@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "SaveEmAll.slnx"
+    "dotnet.defaultSolution": "Save-Em-All.slnx"
 }
