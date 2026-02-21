@@ -885,7 +885,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.16148376, y: -0.60217667}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -964,8 +964,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1eaf499f6f8938941a66c25f1bbde63c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  lockedSprite: {fileID: 21300000, guid: 9882ee7625244844a84d6d12995685bb, type: 3}
-  unlockedSprite: {fileID: 3801355734299715091, guid: b100d6b4cef0c1947913f1d3feef7dc1, type: 3}
 --- !u!61 &445026590
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3226,7 +3224,7 @@ Transform:
   m_GameObject: {fileID: 1962232602}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3.93, y: 4.05, z: 0}
+  m_LocalPosition: {x: 3.83, y: 4.16, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3276,7 +3274,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.75, y: 0.75}
   m_EdgeRadius: 0
 --- !u!1 &1995862572
 GameObject:
@@ -3341,7 +3339,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
