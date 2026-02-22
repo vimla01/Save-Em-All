@@ -1401,7 +1401,7 @@ GameObject:
   - component: {fileID: 762124125}
   - component: {fileID: 762124126}
   - component: {fileID: 762124127}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: MainPlayer
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -2917,7 +2917,8 @@ GameObject:
   - component: {fileID: 1838401203}
   - component: {fileID: 1838401202}
   - component: {fileID: 1838401201}
-  m_Layer: 0
+  - component: {fileID: 1838401207}
+  m_Layer: 6
   m_Name: guard1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3089,12 +3090,30 @@ Transform:
   m_GameObject: {fileID: 1838401200}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 16.6452, y: -6.4374, z: 0}
+  m_LocalPosition: {x: 16.67, y: -5.18, z: 0}
   m_LocalScale: {x: 0.9801, y: 0.96202403, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1838401207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838401200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37dc649d8d6aff6a5a648bb181b7e6dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player: {fileID: 762124124}
+  viewDistance: 6
+  visionMask:
+    serializedVersion: 2
+    m_Bits: 8
+  canSeePlayer: 1
 --- !u!1 &1846491063
 GameObject:
   m_ObjectHideFlags: 0
