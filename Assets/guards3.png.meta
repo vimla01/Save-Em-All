@@ -168,7 +168,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 90
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -238,7 +238,7 @@ TextureImporter:
         width: 253
         height: 446
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -277,10 +277,10 @@ TextureImporter:
       name: guards3_3
       rect:
         serializedVersion: 2
-        x: 490
-        y: 512
-        width: 268
-        height: 471
+        x: 506
+        y: 513
+        width: 253
+        height: 469
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -299,10 +299,10 @@ TextureImporter:
       name: guards3_4
       rect:
         serializedVersion: 2
-        x: 755
-        y: 523
-        width: 249
-        height: 479
+        x: 763
+        y: 513
+        width: 240
+        height: 477
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -321,10 +321,10 @@ TextureImporter:
       name: guards3_6
       rect:
         serializedVersion: 2
-        x: 1013
-        y: 511
-        width: 267
-        height: 487
+        x: 1015
+        y: 514
+        width: 265
+        height: 484
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
