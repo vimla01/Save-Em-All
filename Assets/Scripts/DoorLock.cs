@@ -2,28 +2,26 @@ using UnityEngine;
 
 public class DoorLock : MonoBehaviour
 {
-    private BoxCollider2D blockingCollider;
+    public Sprite lockedSprite;
+    public Sprite unlockedSprite;
 
-    void Start()
+    private SpriteRenderer sr;
+    private BoxCollider2D doorCollider;
+
+    void Awake()
     {
-        // Find the NON-trigger collider (the blocker)
-        BoxCollider2D[] colliders = GetComponents<BoxCollider2D>();
-        foreach (BoxCollider2D col in colliders)
-        {
-            if (!col.isTrigger)
-            {
-                blockingCollider = col;
-                break;
-            }
-        }
+        sr = GetComponent<SpriteRenderer>();
+        doorCollider = GetComponent<BoxCollider2D>();
+
+        sr.sprite = lockedSprite;
     }
 
-    void OnTriggerEnter2D(Collider2D other)
+    void OnCollisionEnter2D(Collision2D collision)
     {
-        if (!other.CompareTag("Player"))
+        if (!collision.gameObject.CompareTag("Player"))
             return;
 
-        PlayerInventory inventory = other.GetComponent<PlayerInventory>();
+        PlayerInventory inventory = collision.gameObject.GetComponent<PlayerInventory>();
 
         if (inventory != null && inventory.hasKey)
         {
@@ -33,7 +31,8 @@ public class DoorLock : MonoBehaviour
 
     void UnlockDoor()
     {
-        if (blockingCollider != null)
-            blockingCollider.enabled = false;
+        sr.sprite = unlockedSprite;
+        doorCollider.enabled = false;   // 🔥 THIS is the key line
+        Debug.Log("🔓 Door unlocked");
     }
 }

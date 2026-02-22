@@ -1,7 +1,32 @@
-[Ll]ibrary/
-[Tt]emp/
-[Bb]uild/
-[Bb]uilds/
-[Ll]ogs/
+# ======================
+# Unity generated files
+# ======================
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
 UserSettings/
-MemoryCaptures/
+
+# ======================
+# Visual Studio / Rider
+# ======================
+*.csproj
+*.csproj.user
+*.sln
+*.suo
+*.user
+*.userprefs
+.vscode/
+
+# ======================
+# Plastic SCM
+# ======================
+.plastic/
+
+# ======================
+# OS junk
+# ======================
+.DS_Store
+Thumbs.db

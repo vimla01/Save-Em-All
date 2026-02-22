@@ -1,4 +1,0 @@
-repository "SaveEmAll/SaveEmAll@13469862210659@cloud"
-  path "/"
-    br "/main"
-    co "/main"
