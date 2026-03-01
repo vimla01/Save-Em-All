@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 43d54ded00ca5724d90ee67e7ecaf7e8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8665436453947147758
+    second: hostage_all_0
+  - first:
+      213: -6702424107857629290
+    second: hostage_all_1
+  - first:
+      213: -8484227028097092623
+    second: hostage_all_2
+  - first:
+      213: 9180554399054542936
+    second: hostage_all_3
+  - first:
+      213: -2638546937276752342
+    second: hostage_all_4
+  - first:
+      213: -8237622041363434226
+    second: hostage_all_5
+  - first:
+      213: 8905932756277738369
+    second: hostage_all_6
+  - first:
+      213: 6494748042030105417
+    second: hostage_all_7
+  - first:
+      213: 1730533904375688482
+    second: hostage_all_8
+  - first:
+      213: 8507849401653823273
+    second: hostage_all_9
+  - first:
+      213: -5892933722702032764
+    second: hostage_all_10
+  - first:
+      213: 5447255489478538582
+    second: hostage_all_11
+  - first:
+      213: 6457315697718892681
+    second: hostage_all_12
+  - first:
+      213: 4146699422265172533
+    second: hostage_all_13
+  - first:
+      213: 7844121246824080395
+    second: hostage_all_14
+  - first:
+      213: -5344718029661830995
+    second: hostage_all_15
+  - first:
+      213: -9089085549422707302
+    second: hostage_all_16
+  - first:
+      213: 4270174066320047908
+    second: hostage_all_17
+  - first:
+      213: 5368650213604729613
+    second: hostage_all_18
+  - first:
+      213: -894004975553027901
+    second: hostage_all_19
+  - first:
+      213: -6662458411497106869
+    second: hostage_all_20
+  - first:
+      213: -5163113762614355941
+    second: hostage_all_21
+  - first:
+      213: 5542608235237762404
+    second: hostage_all_22
+  - first:
+      213: -1645756814333856363
+    second: hostage_all_23
+  - first:
+      213: 8009225984363110751
+    second: hostage_all_24
+  - first:
+      213: 6340979927705811843
+    second: hostage_all_25
+  - first:
+      213: -2761251641870148336
+    second: hostage_all_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hostage_all_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 159
+        width: 57
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee58d3d1b80d14870800000000000000
+      internalID: 8665436453947147758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 155
+        width: 55
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fa12de8c43cf2a0800000000000000
+      internalID: -6702424107857629290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_2
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 150
+        width: 56
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f331842878f14a80800000000000000
+      internalID: -8484227028097092623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_3
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 153
+        width: 54
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858bbc4d591e76f70800000000000000
+      internalID: 9180554399054542936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_4
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 151
+        width: 57
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e9c684a8ff16bd0800000000000000
+      internalID: -2638546937276752342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_5
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 200
+        width: 49
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05ba9ee5661ead80800000000000000
+      internalID: -8237622041363434226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_6
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 145
+        width: 50
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b337bf7aa389b70800000000000000
+      internalID: 8905932756277738369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_7
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 145
+        width: 51
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9434edefeeaf12a50800000000000000
+      internalID: 6494748042030105417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_8
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 145
+        width: 47
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d2512da67140810800000000000000
+      internalID: 1730533904375688482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_9
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 143
+        width: 46
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927881c44f3f11670800000000000000
+      internalID: 8507849401653823273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_10
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 143
+        width: 45
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480dc655008183ea0800000000000000
+      internalID: -5892933722702032764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_11
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 145
+        width: 50
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6553a23c10a889b40800000000000000
+      internalID: 5447255489478538582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_12
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 145
+        width: 51
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988961d2a6efc9950800000000000000
+      internalID: 6457315697718892681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_13
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 145
+        width: 58
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532ee6687290c8930800000000000000
+      internalID: 4146699422265172533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_14
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 13
+        width: 60
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b042b0cc6baebdc60800000000000000
+      internalID: 7844121246824080395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_15
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 17
+        width: 55
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da08161054fb3d5b0800000000000000
+      internalID: -5344718029661830995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 14
+        width: 53
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9df58d49d41dd180800000000000000
+      internalID: -9089085549422707302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_17
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 14
+        width: 56
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f771060b4b24b30800000000000000
+      internalID: 4270174066320047908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_18
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 15
+        width: 60
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d032c39cce6418a40800000000000000
+      internalID: 5368650213604729613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_19
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 13
+        width: 58
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0eabc163bd793f0800000000000000
+      internalID: -894004975553027901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_20
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 14
+        width: 54
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42d6ebbf513a83a0800000000000000
+      internalID: -6662458411497106869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_21
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 15
+        width: 56
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18d074636fe858b0800000000000000
+      internalID: -5163113762614355941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_22
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 15
+        width: 47
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465608ee2dc4bec40800000000000000
+      internalID: 5542608235237762404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_23
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 14
+        width: 46
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595b3fe95e81929e0800000000000000
+      internalID: -1645756814333856363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_24
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 14
+        width: 62
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51aacb199c762f60800000000000000
+      internalID: 8009225984363110751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_25
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 12
+        width: 62
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b79c6f5afaff750800000000000000
+      internalID: 6340979927705811843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hostage_all_26
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 16
+        width: 57
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d9ddee2401ea9d0800000000000000
+      internalID: -2761251641870148336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hostage_all_0: 8665436453947147758
+      hostage_all_1: -6702424107857629290
+      hostage_all_10: -5892933722702032764
+      hostage_all_11: 5447255489478538582
+      hostage_all_12: 6457315697718892681
+      hostage_all_13: 4146699422265172533
+      hostage_all_14: 7844121246824080395
+      hostage_all_15: -5344718029661830995
+      hostage_all_16: -9089085549422707302
+      hostage_all_17: 4270174066320047908
+      hostage_all_18: 5368650213604729613
+      hostage_all_19: -894004975553027901
+      hostage_all_2: -8484227028097092623
+      hostage_all_20: -6662458411497106869
+      hostage_all_21: -5163113762614355941
+      hostage_all_22: 5542608235237762404
+      hostage_all_23: -1645756814333856363
+      hostage_all_24: 8009225984363110751
+      hostage_all_25: 6340979927705811843
+      hostage_all_26: -2761251641870148336
+      hostage_all_3: 9180554399054542936
+      hostage_all_4: -2638546937276752342
+      hostage_all_5: -8237622041363434226
+      hostage_all_6: 8905932756277738369
+      hostage_all_7: 6494748042030105417
+      hostage_all_8: 1730533904375688482
+      hostage_all_9: 8507849401653823273
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
