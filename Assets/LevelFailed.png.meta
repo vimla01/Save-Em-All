@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 21fab6d6711b46d4488e61c194797d1f
+guid: 6e1305fe426472a23b819cb985b451a5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5207488016607335045
-    second: cctv-camera_0
+      213: 6833504859520595867
+    second: LevelFailed_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: cctv-camera_0
+      name: LevelFailed_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 512
-        height: 512
+        width: 1392
+        height: 784
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 582dbf9b2c6b44840800000000000000
-      internalID: 5207488016607335045
+      spriteID: b9771aad67c75de50800000000000000
+      internalID: 6833504859520595867
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      cctv-camera_0: 5207488016607335045
+      LevelFailed_0: 6833504859520595867
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
