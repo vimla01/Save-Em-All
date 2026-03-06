@@ -7,7 +7,7 @@ public class HostageFollow : MonoBehaviour
     public float stopDistance = 1.2f;
 
     private Animator animator;
-    private bool isRescued = false;
+    public bool isRescued = false;
 
     void Start()
     {
