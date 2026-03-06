@@ -10,17 +10,11 @@ public class PlayerHealth : MonoBehaviour
         if (isDead) return;
         isDead = true;
 
-        // stop movement scripts
-        var move = GetComponent<PlayerMovement>();   // rename if yours is different
-        if (move != null) move.enabled = false;
+        Debug.Log("PLAYER DIED");
 
-        var rb = GetComponent<Rigidbody2D>();
-        if (rb != null) rb.linearVelocity = Vector2.zero;
+        PlayerPrefs.SetString("LastLevel", SceneManager.GetActiveScene().name);
+        PlayerPrefs.Save();
 
-        // hide player or play death anim later
-        gameObject.SetActive(false);
-
-        // quick restart (optional)
-        // SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        SceneManager.LoadScene("LevelFailed");
     }
 }

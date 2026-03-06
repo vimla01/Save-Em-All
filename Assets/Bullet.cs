@@ -2,19 +2,30 @@ using UnityEngine;
 
 public class Bullet : MonoBehaviour
 {
-    public float lifeTime = 2f;
-
-    void Start()
+    private void OnTriggerEnter2D(Collider2D other)
     {
-        Destroy(gameObject, lifeTime);
-    }
+        Debug.Log("Bullet touched: " + other.name);
 
-    void OnTriggerEnter2D(Collider2D other)
-    {
         if (other.CompareTag("Player"))
         {
-            var ph = other.GetComponent<PlayerHealth>();
-            if (ph != null) ph.Die();
+            Debug.Log("PLAYER HIT");
+
+            PlayerHealth player = other.GetComponent<PlayerHealth>();
+
+            if (player == null)
+                player = other.GetComponentInParent<PlayerHealth>();
+
+            if (player != null)
+            {
+                player.Die();
+            }
+
+            Destroy(gameObject);
+            return;
+        }
+
+        if (!other.isTrigger)
+        {
             Destroy(gameObject);
         }
     }

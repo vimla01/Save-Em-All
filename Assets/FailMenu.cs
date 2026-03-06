@@ -1,16 +1,23 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class FailMenu : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public void Replay()
     {
-        
+        string lastLevel = PlayerPrefs.GetString("LastLevel", "");
+
+        if (string.IsNullOrEmpty(lastLevel))
+        {
+            Debug.LogError("LastLevel is empty. Player death did not save the level name.");
+            return;
+        }
+
+        SceneManager.LoadScene(lastLevel);
     }
 
-    // Update is called once per frame
-    void Update()
+    public void QuitGame()
     {
-        
+        SceneManager.LoadScene("MainMenu");
     }
 }
