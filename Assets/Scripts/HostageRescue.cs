@@ -7,13 +7,16 @@ public class HostageRescue : MonoBehaviour
 
     void Start()
     {
-        animator = GetComponent<Animator>();
+        animator = GetComponentInChildren<Animator>();
         follow = GetComponent<HostageFollow>();
     }
 
     public void RescueHostage()
     {
-        animator.SetBool("isRescued", true);
-        follow.EnableFollow();
+        if (animator != null)
+            animator.SetBool("isRescued", true);
+
+        if (follow != null)
+            follow.EnableFollow();
     }
 }

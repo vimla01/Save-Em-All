@@ -7,30 +7,54 @@ public class HostageFollow : MonoBehaviour
     public float stopDistance = 1.2f;
 
     private Animator animator;
+    private SpriteRenderer sr;
+
     public bool isRescued = false;
 
     void Start()
     {
         animator = GetComponent<Animator>();
+        sr = GetComponent<SpriteRenderer>();
     }
 
     void Update()
     {
         if (!isRescued || player == null)
+        {
+            if (animator != null)
+                animator.SetFloat("Speed", 0f);
             return;
+        }
 
-        float distance = Vector2.Distance(transform.position, player.position);
+        Vector2 direction = player.position - transform.position;
+        float distance = direction.magnitude;
 
         if (distance > stopDistance)
         {
-            Vector2 direction = (player.position - transform.position).normalized;
+            direction = direction.normalized;
+
             transform.position += (Vector3)(direction * followSpeed * Time.deltaTime);
 
-            animator.Play("Hostage_walk_down"); // temporary
+            if (animator != null)
+            {
+                animator.SetFloat("Speed", 1f);
+                animator.SetFloat("MoveX", direction.x);
+                animator.SetFloat("MoveY", direction.y);
+            }
+
+            // flip only for left/right
+            if (sr != null)
+            {
+                if (direction.x > 0.1f)
+                    sr.flipX = false;
+                else if (direction.x < -0.1f)
+                    sr.flipX = true;
+            }
         }
         else
         {
-            animator.Play("Hostage_Idle_Stand");
+            if (animator != null)
+                animator.SetFloat("Speed", 0f);
         }
     }
 
