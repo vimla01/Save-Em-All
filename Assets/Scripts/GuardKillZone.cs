@@ -6,14 +6,10 @@ public class GuardKillZone : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            PlayerHealth player = other.GetComponent<PlayerHealth>();
-
-            if (player == null)
-                player = other.GetComponentInParent<PlayerHealth>();
-
-            if (player != null)
+            PlayerHealth health = other.GetComponent<PlayerHealth>();
+            if (health != null)
             {
-                player.Die();
+                health.Die();
             }
         }
     }
