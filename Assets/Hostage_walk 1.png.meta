@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 5c3eb6645d48bcdc5bfec3ef9d0acd4c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7330940729804713121
+    second: Hostage_walk_0
+  - first:
+      213: -329093078720844078
+    second: Hostage_walk_1
+  - first:
+      213: 2405655890423672556
+    second: Hostage_walk_2
+  - first:
+      213: -1744336487899580560
+    second: Hostage_walk_3
+  - first:
+      213: 3860996922018725246
+    second: Hostage_walk_4
+  - first:
+      213: 416441824056226317
+    second: Hostage_walk_5
+  - first:
+      213: 9213106606603469591
+    second: Hostage_walk_6
+  - first:
+      213: 9022675861406150033
+    second: Hostage_walk_7
+  - first:
+      213: 2617442920454947927
+    second: Hostage_walk_8
+  - first:
+      213: -7978585487428280609
+    second: Hostage_walk_9
+  - first:
+      213: 4459712997666382187
+    second: Hostage_walk_10
+  - first:
+      213: -7606752260565040944
+    second: Hostage_walk_11
+  - first:
+      213: -367432190201248748
+    second: Hostage_walk_12
+  - first:
+      213: 6800110384803772681
+    second: Hostage_walk_13
+  - first:
+      213: -2475602694493973183
+    second: Hostage_walk_14
+  - first:
+      213: 402506219965356740
+    second: Hostage_walk_15
+  - first:
+      213: -3146530458981996895
+    second: Hostage_walk_16
+  - first:
+      213: 7926276091193696267
+    second: Hostage_walk_17
+  - first:
+      213: -5942055920243866132
+    second: Hostage_walk_18
+  - first:
+      213: 7154708905910523072
+    second: Hostage_walk_19
+  - first:
+      213: 5630137554260480247
+    second: Hostage_walk_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hostage_walk_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 234
+        width: 74
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ace375b0cbbcb560800000000000000
+      internalID: 7330940729804713121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_1
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 233
+        width: 74
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2deedc8a693de6bf0800000000000000
+      internalID: -329093078720844078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_2
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 233
+        width: 75
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee6780694b926120800000000000000
+      internalID: 2405655890423672556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_3
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 233
+        width: 74
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0773ef5c43fdac7e0800000000000000
+      internalID: -1744336487899580560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_4
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 233
+        width: 74
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d7dcf7e34059530800000000000000
+      internalID: 3860996922018725246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_5
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 233
+        width: 75
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02bc70f1af77c500800000000000000
+      internalID: 416441824056226317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_6
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 233
+        width: 74
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713876445a78bdf70800000000000000
+      internalID: 9213106606603469591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_7
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 138
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dea9a44ebf63d70800000000000000
+      internalID: 9022675861406150033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_8
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 134
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7540495e776035420800000000000000
+      internalID: 2617442920454947927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_9
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 131
+        width: 81
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde10c385ce564190800000000000000
+      internalID: -7978585487428280609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 134
+        width: 78
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61e812c75514ed30800000000000000
+      internalID: 4459712997666382187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_11
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 132
+        width: 83
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d00f9e0f136f6690800000000000000
+      internalID: -7606752260565040944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_12
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 133
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414c208ae5e96eaf0800000000000000
+      internalID: -367432190201248748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_13
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 130
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9097cafcd58de5e50800000000000000
+      internalID: 6800110384803772681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_14
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 3
+        width: 75
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145dfa53774e4add0800000000000000
+      internalID: -2475602694493973183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_15
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 7
+        width: 75
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca9be4464df59500800000000000000
+      internalID: 402506219965356740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_16
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 5
+        width: 76
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a66e65f7374554d0800000000000000
+      internalID: -3146530458981996895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_17
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 3
+        width: 74
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00a5471c1acffd60800000000000000
+      internalID: 7926276091193696267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_18
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 5
+        width: 75
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce58b567f93998da0800000000000000
+      internalID: -5942055920243866132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_19
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 4
+        width: 75
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4de18b7d1aa4360800000000000000
+      internalID: 7154708905910523072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hostage_walk_20
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 4
+        width: 75
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0584e9644422e40800000000000000
+      internalID: 5630137554260480247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hostage_walk_0: 7330940729804713121
+      Hostage_walk_1: -329093078720844078
+      Hostage_walk_10: 4459712997666382187
+      Hostage_walk_11: -7606752260565040944
+      Hostage_walk_12: -367432190201248748
+      Hostage_walk_13: 6800110384803772681
+      Hostage_walk_14: -2475602694493973183
+      Hostage_walk_15: 402506219965356740
+      Hostage_walk_16: -3146530458981996895
+      Hostage_walk_17: 7926276091193696267
+      Hostage_walk_18: -5942055920243866132
+      Hostage_walk_19: 7154708905910523072
+      Hostage_walk_2: 2405655890423672556
+      Hostage_walk_20: 5630137554260480247
+      Hostage_walk_3: -1744336487899580560
+      Hostage_walk_4: 3860996922018725246
+      Hostage_walk_5: 416441824056226317
+      Hostage_walk_6: 9213106606603469591
+      Hostage_walk_7: 9022675861406150033
+      Hostage_walk_8: 2617442920454947927
+      Hostage_walk_9: -7978585487428280609
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
