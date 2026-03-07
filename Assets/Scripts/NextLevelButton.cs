@@ -5,11 +5,12 @@ public class NextLevelButton : MonoBehaviour
 {
     public void LoadNextLevel()
     {
-        int nextIndex = SceneManager.GetActiveScene().buildIndex + 1;
+        int lastLevel = PlayerPrefs.GetInt("LastLevel");
+        int nextLevel = lastLevel + 1;
 
-        if (nextIndex < SceneManager.sceneCountInBuildSettings)
+        if (nextLevel < SceneManager.sceneCountInBuildSettings)
         {
-            SceneManager.LoadScene(nextIndex);
+            SceneManager.LoadScene(nextLevel);
         }
         else
         {

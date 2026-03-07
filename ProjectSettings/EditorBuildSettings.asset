@@ -8,7 +8,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MainMenu.unity
     guid: 7d5e85861aee8dc3cb89e0fd1ff4a03c
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/LevelSelect.unity
     guid: 7ae0418cbd20b683da44907449792f19
   - enabled: 1
@@ -17,6 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level1.unity
     guid: 1b05b6a50adcf50d29d63e50beab4a60
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: 99fe5ccd306be54419e57020277851dc
   - enabled: 1
     path: Assets/Scenes/LevelSuccess.unity
     guid: 360d5b5e8fefe53508ef5bf696b79e9c
