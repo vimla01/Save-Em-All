@@ -1,6 +1,3 @@
-# ======================
-# Unity generated files
-# ======================
 Library/
 Temp/
 Obj/
@@ -9,24 +6,24 @@ Builds/
 Logs/
 UserSettings/
 
-# ======================
-# Visual Studio / Rider
-# ======================
 *.csproj
-*.csproj.user
+*.unityproj
 *.sln
 *.suo
+*.tmp
 *.user
 *.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
 .vscode/
 
-# ======================
-# Plastic SCM
-# ======================
 .plastic/
 
-# ======================
-# OS junk
-# ======================
 .DS_Store
 Thumbs.db
