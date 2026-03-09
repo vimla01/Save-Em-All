@@ -1,57 +1,103 @@
 using UnityEngine;
+using System.Collections;
 
 public class PlayerMovement : MonoBehaviour
 {
-    public float moveSpeed = 5f;
+    public float moveDistance = 1f;
+    public float moveSpeed = 4f;
+
+    private bool isMoving = false;
 
     private Rigidbody2D rb;
-    private Vector2 movement;
-
     private Animator animator;
     private SpriteRenderer sr;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-
         animator = GetComponentInChildren<Animator>(true);
         sr = GetComponentInChildren<SpriteRenderer>(true);
-
-        if (rb == null) Debug.LogError("PlayerRoot needs Rigidbody2D!");
-        if (animator == null) Debug.LogError("MainPlayer needs Animator!");
-        if (sr == null) Debug.LogError("MainPlayer needs SpriteRenderer!");
     }
 
+    // ⭐ KEYBOARD INPUT
     void Update()
+{
+    if (isMoving) return;
+
+    // TAP movement
+    if (Input.GetKeyDown(KeyCode.W) || Input.GetKeyDown(KeyCode.UpArrow))
+        MoveUp();
+
+    else if (Input.GetKeyDown(KeyCode.S) || Input.GetKeyDown(KeyCode.DownArrow))
+        MoveDown();
+
+    else if (Input.GetKeyDown(KeyCode.A) || Input.GetKeyDown(KeyCode.LeftArrow))
+        MoveLeft();
+
+    else if (Input.GetKeyDown(KeyCode.D) || Input.GetKeyDown(KeyCode.RightArrow))
+        MoveRight();
+
+
+    // HOLD movement
+    else if (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow))
+        MoveUp();
+
+    else if (Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow))
+        MoveDown();
+
+    else if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
+        MoveLeft();
+
+    else if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
+        MoveRight();
+}
+
+    IEnumerator Move(Vector2 direction)
     {
-        float inputX = Input.GetAxisRaw("Horizontal");
-        float inputY = Input.GetAxisRaw("Vertical");
+        if (isMoving) yield break;
 
-        if (Mathf.Abs(inputX) > Mathf.Abs(inputY))
-            movement = new Vector2(inputX, 0);
-        else
-            movement = new Vector2(0, inputY);
+        isMoving = true;
 
-        movement = movement.normalized;
+        Vector2 startPos = rb.position;
+        Vector2 targetPos = startPos + direction * moveDistance;
+
+        UpdateAnimation(direction);
+
+        float t = 0;
+
+        while (t < 1)
+        {
+            t += Time.deltaTime * moveSpeed;
+            rb.MovePosition(Vector2.Lerp(startPos, targetPos, t));
+            yield return null;
+        }
+
+        rb.MovePosition(targetPos);
 
         if (animator != null)
+            animator.SetFloat("Speed", 0);
+
+        isMoving = false;
+    }
+
+    void UpdateAnimation(Vector2 dir)
+    {
+        if (animator != null)
         {
-            animator.SetFloat("MoveX", movement.x);
-            animator.SetFloat("MoveY", movement.y);
-            animator.SetFloat("Speed", movement.sqrMagnitude);
+            animator.SetFloat("MoveX", dir.x);
+            animator.SetFloat("MoveY", dir.y);
+            animator.SetFloat("Speed", 1);
         }
 
-        // flip only when moving left/right
         if (sr != null)
         {
-            if (movement.x > 0) sr.flipX = false;
-            else if (movement.x < 0) sr.flipX = true;
+            if (dir.x > 0) sr.flipX = false;
+            if (dir.x < 0) sr.flipX = true;
         }
     }
 
-    void FixedUpdate()
-    {
-        if (rb != null)
-            rb.linearVelocity = movement * moveSpeed;
-    }
+    public void MoveUp() { StartCoroutine(Move(Vector2.up)); }
+    public void MoveDown() { StartCoroutine(Move(Vector2.down)); }
+    public void MoveLeft() { StartCoroutine(Move(Vector2.left)); }
+    public void MoveRight() { StartCoroutine(Move(Vector2.right)); }
 }
