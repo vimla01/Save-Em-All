@@ -12,7 +12,7 @@ public class MenuManager : MonoBehaviour
 
     public void OpenSettings()
     {
-        Debug.Log("Settings Clicked");
+        SceneManager.LoadScene("Instruction");
     }
 
     public void LoadLevel1()
