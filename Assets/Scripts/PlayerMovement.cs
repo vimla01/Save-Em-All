@@ -66,6 +66,5 @@ public class PlayerMovement : MonoBehaviour
     public void SetJoystickInput(Vector2 input)
     {
         joystickInput = input;
-        Debug.Log("Joystick Input Set: " + input);
     }
 }

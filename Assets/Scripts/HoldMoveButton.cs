@@ -1,16 +1,15 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class SimpleJoystick : MonoBehaviour, IDragHandler, IPointerUpHandler
+public class HoldMoveButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 {
     public PlayerMovement player;
+    public Vector2 direction;
 
-    public void OnDrag(PointerEventData eventData)
+    public void OnPointerDown(PointerEventData eventData)
     {
-        Vector2 dir = new Vector2(eventData.delta.x, eventData.delta.y).normalized;
-
         if (player != null)
-            player.SetJoystickInput(dir);
+            player.SetJoystickInput(direction);
     }
 
     public void OnPointerUp(PointerEventData eventData)
