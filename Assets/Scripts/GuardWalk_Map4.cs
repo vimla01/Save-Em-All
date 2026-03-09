@@ -5,9 +5,12 @@ public class GuardWalk_Map4 : MonoBehaviour
 {
     public Transform pointA;
     public Transform pointB;
+    public Transform pointC;
     public float speed = 2f;
 
-    private Transform target;
+    private Transform[] patrolNodes;
+    private int currentNodeIndex = 0;
+    private int patrolDirection = 1;
 
     private Rigidbody2D rb;
     private SpriteRenderer sr;
@@ -24,12 +27,12 @@ public class GuardWalk_Map4 : MonoBehaviour
 
     void Start()
     {
-        target = pointB;
+        patrolNodes = new Transform[] { pointA, pointB, pointC };
     }
 
     void FixedUpdate()
     {
-        if (pointA == null || pointB == null) return;
+        if (pointA == null || pointB == null || pointC == null) return;
 
         if (vision != null && vision.canSeePlayer)
         {
@@ -41,6 +44,26 @@ public class GuardWalk_Map4 : MonoBehaviour
             return;
         }
 
+        Transform target = patrolNodes[currentNodeIndex];
+        Vector2 toTarget = (Vector2)target.position - rb.position;
+
+        if (toTarget.magnitude < 0.05f)
+        {
+            currentNodeIndex += patrolDirection;
+
+            if (currentNodeIndex >= patrolNodes.Length)
+            {
+                patrolDirection = -1;
+                currentNodeIndex = patrolNodes.Length - 2;
+            }
+            else if (currentNodeIndex < 0)
+            {
+                patrolDirection = 1;
+                currentNodeIndex = 1;
+            }
+        }
+
+        target = patrolNodes[currentNodeIndex];
         Vector2 dir = ((Vector2)target.position - rb.position).normalized;
 
         rb.MovePosition(rb.position + dir * speed * Time.fixedDeltaTime);
@@ -50,10 +73,5 @@ public class GuardWalk_Map4 : MonoBehaviour
 
         if (sr != null && Mathf.Abs(dir.x) > 0.01f)
             sr.flipX = dir.x < 0;
-
-        if (Vector2.Distance(rb.position, target.position) < 0.05f)
-        {
-            target = target == pointA ? pointB : pointA;
-        }
     }
 }

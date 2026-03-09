@@ -518,9 +518,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 762124124}
-  followSpeed: 6
-  startFollowDistance: 1.8
-  stopFollowDistance: 1.2
+  followSpeed: 4
+  startFollowDistance: 2
+  stopFollowDistance: 2
   isRescued: 0
 --- !u!70 &365913644
 CapsuleCollider2D:
@@ -1171,7 +1171,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33cc1146e2ac8aab79dbfe75493983ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 5
+  moveSpeed: 4
 --- !u!114 &762124127
 MonoBehaviour:
   m_ObjectHideFlags: 0

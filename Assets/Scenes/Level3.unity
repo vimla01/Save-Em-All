@@ -841,9 +841,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 762124124}
-  followSpeed: 6
-  startFollowDistance: 1.8
-  stopFollowDistance: 1.2
+  followSpeed: 4
+  startFollowDistance: 2
+  stopFollowDistance: 2
   isRescued: 0
 --- !u!70 &365913644
 CapsuleCollider2D:
@@ -879,8 +879,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.088949196, y: 0.0719556}
-  m_Size: {x: 0.20530057, y: 0.7892903}
+  m_Offset: {x: -0.054578014, y: 0.30430815}
+  m_Size: {x: 0.27404293, y: 0.32458553}
   m_Direction: 0
 --- !u!1 &378997309
 GameObject:
@@ -997,8 +997,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7eb84ef7d9c376c2aa7dfa679ce355fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  pointA: {fileID: 903930055}
-  pointB: {fileID: 405615354}
+  pointA: {fileID: 2004270245}
+  pointB: {fileID: 903930055}
+  pointC: {fileID: 405615354}
   speed: 2
 --- !u!114 &382819029
 MonoBehaviour:
@@ -2197,7 +2198,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33cc1146e2ac8aab79dbfe75493983ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 5
+  moveSpeed: 4
 --- !u!114 &762124127
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4837,6 +4838,37 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.2, y: 4.4}
   m_EdgeRadius: 0
+--- !u!1 &2004270244
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2004270245}
+  m_Layer: 0
+  m_Name: PointD
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2004270245
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2004270244}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.37, y: -5.44, z: -0.10397224}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2015125829
 GameObject:
   m_ObjectHideFlags: 0
@@ -5273,3 +5305,4 @@ SceneRoots:
   - {fileID: 382819037}
   - {fileID: 903930055}
   - {fileID: 405615354}
+  - {fileID: 2004270245}
