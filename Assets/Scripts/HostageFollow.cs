@@ -3,13 +3,17 @@ using UnityEngine;
 public class HostageFollow : MonoBehaviour
 {
     public Transform player;
-    public float followSpeed = 2f;
-    public float stopDistance = 1.2f;
+    public float followSpeed = 3f;
+    public float startFollowDistance = 1.8f;
+    public float stopFollowDistance = 1.2f;
 
     private Animator animator;
     private SpriteRenderer sr;
 
     public bool isRescued = false;
+
+    private bool isFollowing = false;
+    private Vector2 lastMoveDir = Vector2.down;
 
     void Start()
     {
@@ -21,40 +25,64 @@ public class HostageFollow : MonoBehaviour
     {
         if (!isRescued || player == null)
         {
-            if (animator != null)
-                animator.SetFloat("Speed", 0f);
+            SetIdle();
             return;
         }
 
-        Vector2 direction = player.position - transform.position;
-        float distance = direction.magnitude;
+        Vector2 currentPos = transform.position;
+        Vector2 targetPos = player.position;
+        Vector2 toPlayer = targetPos - currentPos;
+        float distance = toPlayer.magnitude;
 
-        if (distance > stopDistance)
+        if (!isFollowing && distance > startFollowDistance)
+            isFollowing = true;
+
+        if (isFollowing && distance < stopFollowDistance)
+            isFollowing = false;
+
+        if (isFollowing)
         {
-            direction = direction.normalized;
+            Vector2 newPos = Vector2.MoveTowards(currentPos, targetPos, followSpeed * Time.deltaTime);
+            Vector2 moveDir = newPos - currentPos;
 
-            transform.position += (Vector3)(direction * followSpeed * Time.deltaTime);
+            transform.position = newPos;
 
-            if (animator != null)
+            if (moveDir.sqrMagnitude > 0.0001f)
             {
-                animator.SetFloat("Speed", 1f);
-                animator.SetFloat("MoveX", direction.x);
-                animator.SetFloat("MoveY", direction.y);
+                moveDir.Normalize();
+                lastMoveDir = moveDir;
+
+                if (animator != null)
+                {
+                    animator.SetFloat("Speed", 1f);
+                    animator.SetFloat("MoveX", moveDir.x);
+                    animator.SetFloat("MoveY", moveDir.y);
+                }
+
+                if (sr != null)
+                {
+                    if (moveDir.x > 0.1f) sr.flipX = false;
+                    else if (moveDir.x < -0.1f) sr.flipX = true;
+                }
             }
-
-            // flip only for left/right
-            if (sr != null)
+            else
             {
-                if (direction.x > 0.1f)
-                    sr.flipX = false;
-                else if (direction.x < -0.1f)
-                    sr.flipX = true;
+                SetIdle();
             }
         }
         else
         {
-            if (animator != null)
-                animator.SetFloat("Speed", 0f);
+            SetIdle();
+        }
+    }
+
+    void SetIdle()
+    {
+        if (animator != null)
+        {
+            animator.SetFloat("Speed", 0f);
+            animator.SetFloat("MoveX", lastMoveDir.x);
+            animator.SetFloat("MoveY", lastMoveDir.y);
         }
     }
 
