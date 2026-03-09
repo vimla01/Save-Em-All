@@ -3,25 +3,38 @@ using UnityEngine.SceneManagement;
 
 public class ExitTrigger : MonoBehaviour
 {
-public HostageFollow hostageFollow;
+    public HostageFollow hostageFollow;
 
-
-private void OnTriggerEnter2D(Collider2D other)
-{
-    if (other.CompareTag("Player"))
+    private void OnTriggerEnter2D(Collider2D other)
     {
-        if (hostageFollow != null && hostageFollow.isRescued)
+        if (other.CompareTag("Player"))
         {
-            Debug.Log("Hostage rescued, exiting level!");
+            if (hostageFollow != null && hostageFollow.isRescued)
+            {
+                Debug.Log("Hostage rescued, exiting level!");
 
-            SceneManager.LoadScene("LevelSuccess");
-        }
-        else
-        {
-            Debug.Log("Rescue the hostage first!");
+                // Detect current level number
+                string currentScene = SceneManager.GetActiveScene().name;
+
+                if (currentScene.StartsWith("Level"))
+                {
+                    int currentLevel = int.Parse(currentScene.Replace("Level", ""));
+
+                    int unlockedLevel = PlayerPrefs.GetInt("UnlockedLevel", 1);
+
+                    if (currentLevel >= unlockedLevel)
+                    {
+                        PlayerPrefs.SetInt("UnlockedLevel", currentLevel + 1);
+                        PlayerPrefs.Save();
+                    }
+                }
+
+                SceneManager.LoadScene("LevelSuccess");
+            }
+            else
+            {
+                Debug.Log("Rescue the hostage first!");
+            }
         }
     }
-}
-
-
 }
