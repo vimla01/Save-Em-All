@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 15df21e9a4a00894294b51189aae8326
+guid: d35a753c40a64f80abaf907422943b80
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5558465666502782853
-    second: level paused_0
+      213: -3414601443183498122
+    second: LevelFail_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: level paused_0
+      name: LevelFail_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 348
-        height: 196
+        width: 1392
+        height: 784
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b7095e32dec5cd2b0800000000000000
-      internalID: -5558465666502782853
+      spriteID: 67ce2892416ec90d0800000000000000
+      internalID: -3414601443183498122
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      level paused_0: -5558465666502782853
+      LevelFail_0: -3414601443183498122
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

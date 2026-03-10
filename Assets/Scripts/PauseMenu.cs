@@ -3,18 +3,16 @@ using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
-    public string levelName;   // the level we paused from
-
     public void ResumeGame()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(levelName);
+        gameObject.SetActive(false);
     }
 
     public void ReplayLevel()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(levelName);
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     public void QuitToMenu()
