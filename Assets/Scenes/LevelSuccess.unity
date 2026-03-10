@@ -201,9 +201,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 887437707}
-        m_TargetAssemblyTypeName: MenuManager, Assembly-CSharp
-        m_MethodName: PlayGame
+      - m_Target: {fileID: 887437706}
+        m_TargetAssemblyTypeName: FailMenu, Assembly-CSharp
+        m_MethodName: QuitGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -490,6 +490,7 @@ GameObject:
   - component: {fileID: 887437706}
   - component: {fileID: 887437707}
   - component: {fileID: 887437708}
+  - component: {fileID: 887437709}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -617,6 +618,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: da27de99e6c7a6721a5d96b13daba89c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &887437709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887437701}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 028d7dd474255af56b7d4bc81b4ed9b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &965488182
