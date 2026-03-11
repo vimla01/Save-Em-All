@@ -133,7 +133,6 @@ GameObject:
   - component: {fileID: 309074791}
   - component: {fileID: 309074790}
   - component: {fileID: 309074795}
-  - component: {fileID: 309074796}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -253,26 +252,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a448cfeadcf92b4fabb69c9280a369a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  levelButtons:
-  - {fileID: 1862408439}
-  - {fileID: 499621661}
-  - {fileID: 491738543}
-  lockIcons:
-  - {fileID: 1043114774}
-  - {fileID: 1043114774}
-  - {fileID: 1690832626}
---- !u!114 &309074796
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 309074789}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7513441ca523fd64c84be8f1bfad85a9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
+  level1Button: {fileID: 1862408439}
+  level2Button: {fileID: 499621661}
+  level3Button: {fileID: 491738543}
+  lock2: {fileID: 1043114774}
+  lock3: {fileID: 1690832626}
 --- !u!1 &491738541
 GameObject:
   m_ObjectHideFlags: 0

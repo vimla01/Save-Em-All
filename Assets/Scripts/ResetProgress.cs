@@ -4,7 +4,7 @@ public class ResetProgress : MonoBehaviour
 {
     void Start()
     {
-        PlayerPrefs.DeleteAll();
-        Debug.Log("Progress Reset");
+        PlayerPrefs.SetInt("UnlockedLevel", 1);
+        PlayerPrefs.Save();
     }
 }

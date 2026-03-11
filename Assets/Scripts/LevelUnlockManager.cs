@@ -3,25 +3,22 @@ using UnityEngine.UI;
 
 public class LevelUnlockManager : MonoBehaviour
 {
-    public Button[] levelButtons;
-    public GameObject[] lockIcons;
+    public Button level1Button;
+    public Button level2Button;
+    public Button level3Button;
+
+    public GameObject lock2;
+    public GameObject lock3;
 
     void Start()
     {
         int unlockedLevel = PlayerPrefs.GetInt("UnlockedLevel", 1);
 
-        for (int i = 0; i < levelButtons.Length; i++)
-        {
-            if (i + 1 <= unlockedLevel)
-            {
-                levelButtons[i].interactable = true;
-                lockIcons[i].SetActive(false);
-            }
-            else
-            {
-                levelButtons[i].interactable = false;
-                lockIcons[i].SetActive(true);
-            }
-        }
+        level1Button.interactable = true;
+        level2Button.interactable = unlockedLevel >= 2;
+        level3Button.interactable = unlockedLevel >= 3;
+
+        lock2.SetActive(unlockedLevel < 2);
+        lock3.SetActive(unlockedLevel < 3);
     }
 }
