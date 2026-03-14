@@ -1,11 +1,19 @@
-Library/
-Temp/
-Obj/
-Build/
-Builds/
-Logs/
+# Unity folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
 UserSettings/
 
+# APK / Android builds
+*.apk
+*.aab
+saveemall_02/
+saveemall_03/
+
+# Visual Studio / IDE files
 *.csproj
 *.unityproj
 *.sln
@@ -21,20 +29,12 @@ UserSettings/
 *.opendb
 *.VC.db
 
+# VS Code
 .vscode/
 
+# Plastic SCM
 .plastic/
 
+# OS files
 .DS_Store
 Thumbs.db
-*.apk
-*.aab
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Bb]uild/
-[Bb]uilds/
-[Ll]ogs/
-UserSettings/
-saveemall_03/
-saveemall_02/
