@@ -1,4 +1,5 @@
 # Save 'Em All
+<img width="512" height="512" alt="logo 1" src="https://github.com/user-attachments/assets/ff42f48e-8036-43d8-8b15-08cfda05fa1a" />
 
 **Save 'Em All** is a stealth rescue game where your mission is to save hostages trapped inside guarded rooms. Each level presents a new map layout filled with patrolling guards, obstacles, and locked areas that make every rescue mission unique.
 
@@ -28,7 +29,7 @@ Rescue the hostages, outsmart the guards, and escape successfully in **Save 'Em 
 
 ## Screenshots
 
-_Add your game screenshots here_
+<img width="1920" height="1035" alt="Screenshot 2026-03-11 225418 1" src="https://github.com/user-attachments/assets/e0c76904-eae3-4506-886c-427ca47c9d45" />
 
 ## How to Play
 
