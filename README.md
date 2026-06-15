@@ -55,4 +55,4 @@ Rescue the hostages, outsmart the guards, and escape successfully in **Save 'Em 
 
 ## Author 
 
-Develop by vimla,anushka,astha.
+Developed by Vimla,Anushka,Astha.
